@@ -1,0 +1,132 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+#toggle-theme {
+  font-size: 1.2rem;
+  padding: 5px 10px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* Form styling */
+.prompt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.prompt-form label {
+  font-weight: bold;
+}
+
+.prompt-form select,
+.prompt-form input,
+.prompt-form button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.prompt-form button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.prompt-form button:hover {
+  background-color: #3730a3;
+}
+
+/* Output section */
+.output-section h2 {
+  margin-bottom: 10px;
+}
+
+.output-box {
+  min-height: 100px;
+  padding: 15px;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+}
+
+#copy-btn {
+  background-color: #10b981;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#copy-btn:hover {
+  background-color: #059669;
+}
+
+/* Dark mode */
+body.dark {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+body.dark .container {
+  background-color: #1f2937;
+}
+
+body.dark .output-box {
+  background-color: #374151;
+}
+
+body.dark #generate-btn {
+  background-color: #6366f1;
+}
+
+body.dark #copy-btn {
+  background-color: #22c55e;
+}
+
+body.dark select,
+body.dark input {
+  background-color: #374151;
+  color: #f3f4f6;
+  border: 1px solid #475569;
+}
